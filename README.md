@@ -13,8 +13,8 @@ O **Starget** é responsável pela inteligência de raspagem de dados do sistema
 
 ## Releases
 
-### v0.1.00 — 06/03/2026
+### v0.1.0 — 06/03/2026
 - **Added:** Início do projeto.
 - **Added:** Captura simples de HTML via Python.
-### v0.1.07 — 07/03/2026
+### v0.1.1 — 07/03/2026
 - **Added:** organização das ideias.
